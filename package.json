@@ -1,0 +1,18 @@
+{
+  "name": "whatsapp-finance-assistant",
+  "version": "1.0.0",
+  "description": "Ask about your spending in a chat and get the figure back. Read-only, with made-up sample data.",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "chat": "node src/chat.js",
+    "start": "node src/server.js",
+    "report": "node src/report.js",
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0"
+  }
+}
